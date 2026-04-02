@@ -1,0 +1,57 @@
+import pygame
+
+# Grid
+CELL_SIZE = 40
+ROWS = 12
+COLS = 18
+
+# Screen
+HUD_HEIGHT = 80
+WIDTH = COLS * CELL_SIZE
+HEIGHT = ROWS * CELL_SIZE + HUD_HEIGHT
+FPS = 60
+
+# Timing
+PLAYER_MOVE_DELAY = 120
+PLAYER_PUSH_DELAY = 220
+BASE_MONSTER_MOVE_DELAY = 260
+MIN_MONSTER_MOVE_DELAY = 90
+BAG_FALL_DELAY = 140
+
+# Fireball
+FIREBALL_MOVE_DELAY = 70
+FIREBALL_COOLDOWN = 1800
+
+# Colors
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+RED = (220, 30, 30)
+GREEN = (0, 220, 0)
+BLUE = (50, 120, 255)
+YELLOW = (255, 215, 0)
+ORANGE = (255, 140, 0)
+BROWN = (120, 72, 0)
+DARK_GRAY = (40, 40, 40)
+LIGHT_GRAY = (160, 160, 160)
+DIRT_COLOR = (194, 118, 28)
+TUNNEL_COLOR = (15, 15, 15)
+
+# Tiles
+DIRT = 0
+EMPTY = 1
+WALL = 2
+EMERALD = 3
+GOLD = 4
+
+# Directions
+UP = (0, -1)
+DOWN = (0, 1)
+LEFT = (-1, 0)
+RIGHT = (1, 0)
+
+DIRECTION_KEYS = {
+    pygame.K_UP: UP,
+    pygame.K_DOWN: DOWN,
+    pygame.K_LEFT: LEFT,
+    pygame.K_RIGHT: RIGHT,
+}
